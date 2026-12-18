@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контактный зоопарк</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Контактный зоопарк</h1>
+    <p class="subtitle">Наши животные и уход за ними</p>
+  </header>
+
+  <main class="container">
+
+    <section class="form-section">
+      <h2>Добавить животное</h2>
+      <form id="animal-form">
+        <input type="text" id="name" placeholder="Кличка" required>
+        <select id="species">
+          <option value="Кролик">Кролик</option>
+          <option value="Коза">Коза</option>
+          <option value="Овца">Овца</option>
+          <option value="Енот">Енот</option>
+          <option value="Морская свинка">Морская свинка</option>
+          <option value="Птица">Птица</option>
+        </select>
+        <input type="text" id="enclosure" placeholder="Вольер">
+        <input type="text" id="description" placeholder="Краткое описание">
+        <button type="submit">Добавить</button>
+      </form>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="search" placeholder="Поиск по кличке">
+      <select id="filter-species">
+        <option value="">Все виды</option>
+        <option value="Кролик">Кролик</option>
+        <option value="Коза">Коза</option>
+        <option value="Овца">Овца</option>
+        <option value="Енот">Енот</option>
+        <option value="Морская свинка">Морская свинка</option>
+        <option value="Птица">Птица</option>
+      </select>
+      <select id="filter-fed">
+        <option value="">Все животные</option>
+        <option value="fed">Покормленные</option>
+        <option value="not-fed">Не покормленные</option>
+      </select>
+    </section>
+
+    <section id="animals-list" class="animals-grid"></section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
