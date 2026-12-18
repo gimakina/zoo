@@ -1,0 +1,205 @@
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #222;
+  --accent: #6d4c41;
+  --accent-dark: #4e342e;
+  --fed: #9e9e9e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  background: var(--accent);
+  color: #fff;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.subtitle {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.form-section h2 {
+  margin-top: 0;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  flex: 1 1 200px;
+}
+
+form button {
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+form button:hover {
+  background: var(--accent-dark);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  flex: 1 1 200px;
+}
+
+.animals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid var(--accent);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card.fed {
+  border-left-color: var(--fed);
+  opacity: 0.7;
+}
+
+.card.fed h3 {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.enclosure {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.description {
+  font-size: 14px;
+  margin: 0;
+  color: #444;
+  line-height: 1.4;
+}
+
+.species-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #fff;
+  background: #607d8b;
+}
+
+.species-кролик { background: #8d6e63; }
+.species-коза { background: #6d4c41; }
+.species-овца { background: #9e9e9e; }
+.species-енот { background: #37474f; }
+.species-морская-свинка { background: #ad1457; }
+.species-птица { background: #1565c0; }
+
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+  padding-top: 6px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 9px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.15s ease;
+}
+
+.btn-fed {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-fed:hover {
+  background: var(--accent-dark);
+}
+
+.btn-delete {
+  background: #e53935;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #c62828;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #888;
+  padding: 30px;
+}
